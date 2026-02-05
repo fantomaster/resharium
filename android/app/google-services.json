@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "287921916574",
+    "project_id": "resharium",
+    "storage_bucket": "resharium.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287921916574:android:53885144b93ad80ba6c98f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAKR3HEhg_yy09U93Crxvpo7WQQ7BMBbo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

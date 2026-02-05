@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "resharium",
+          "appId": "1:287921916574:android:53885144b93ad80ba6c98f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "resharium",
+          "configurations": {
+            "android": "1:287921916574:android:53885144b93ad80ba6c98f",
+            "ios": "1:287921916574:ios:eaaef28464476cf1a6c98f",
+            "macos": "1:287921916574:ios:eaaef28464476cf1a6c98f",
+            "web": "1:287921916574:web:050f2fb5fa301f18a6c98f",
+            "windows": "1:287921916574:web:327219137045d760a6c98f"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
